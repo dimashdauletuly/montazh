@@ -3,3 +3,6 @@
 __pycache__/
 *.tmp.mp4
 .DS_Store
+node_modules/
+remotion-tmp/
+out/frames/
